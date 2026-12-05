@@ -25,7 +25,8 @@ im mostly seen w my kids or friends
 
 ‧₊˚✩彡 fandoms im in!: madoka magica,black butler,soul eater,jojos bizarre Adventure, genshin impact, honkai star rail(mostly for mydei, phainon, sunday and boothill), sally face, pjsk, panty and stocking, future diary, greek mythology (weirdos DNI),Apothecary diaries.
 
-<img width="800" height="282" alt="0235D4B6-C434-495B-AC21-58B675CC36BA" src="https://github.com/user-attachments/assets/5f44ca77-6df1-4fca-9349-9285d543a612" />
+<img width="600" height="270" alt="00201789-1205-4B42-9169-74C40FDE263F" src="https://github.com/user-attachments/assets/4e18f6b8-f5fb-49ab-8e2a-de09ef0f7933" />
+
 
 <img width="274" height="16" alt="IMG_1122" src="https://github.com/user-attachments/assets/bc3ff6a0-8d86-4c72-a981-07ebdadcf5a4" />
 
