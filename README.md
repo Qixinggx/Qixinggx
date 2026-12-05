@@ -1,10 +1,10 @@
 
 
+<img width="274" height="16" alt="IMG_1122" src="https://github.com/user-attachments/assets/ad5bdbe2-5780-4da8-b855-36eb208ec08d" /> 
 
 <img width="1200" height="675" alt="IMG_1450" src="https://github.com/user-attachments/assets/23f95887-2307-4112-83c9-19d6eaa4885d" />
 
 
-<img width="274" height="16" alt="IMG_1122" src="https://github.com/user-attachments/assets/ad5bdbe2-5780-4da8-b855-36eb208ec08d" />
 
 
 hayoo,,! im sayu/yin 
@@ -41,7 +41,6 @@ im also a ganyu/odette Danica kin
 
 <img width="1200" height="2133" alt="IMG_1434" src="https://github.com/user-attachments/assets/9799596e-a4bd-4acb-823b-8251d7274006" />
 
-<img width="1920" height="420" alt="IMG_1452" src="https://github.com/user-attachments/assets/945d8574-ace4-45dc-afb2-cc683800ede9" />
 
 <img width="1920" height="420" alt="IMG_1452" src="https://github.com/user-attachments/assets/93273d06-65ad-44af-ac58-7b6ffee29b9f" />
 
