@@ -1,12 +1,16 @@
-<img width="274" height="16" alt="IMG_1122" src="https://github.com/user-attachments/assets/a8c7d5e0-11e2-42c5-9dad-a2551ec552eb" />
+<img width="2048" height="294" alt="IMG_1453" src="https://github.com/user-attachments/assets/dbe66ef8-fb67-4b08-8348-428ebf5a6eb1" />
 
-<img width="1200" height="400" alt="IMG_1112" src="https://github.com/user-attachments/assets/0187355b-4ddc-478c-a4d1-c0b3746ffd6a" />
+
+<img width="1200" height="675" alt="IMG_1450" src="https://github.com/user-attachments/assets/23f95887-2307-4112-83c9-19d6eaa4885d" />
+
 
 <img width="274" height="16" alt="IMG_1122" src="https://github.com/user-attachments/assets/ad5bdbe2-5780-4da8-b855-36eb208ec08d" />
 
 
 hayoo,,! im sayu/yin 
 <img width="150" height="20" alt="IMG_1193" src="https://github.com/user-attachments/assets/0fd069a2-b513-4cf5-86ca-d1a7b6e105fb" />
+
+<img width="2048" height="294" alt="IMG_1453" src="https://github.com/user-attachments/assets/0902f0b3-c8a0-4c7c-b45c-cf26294c4c18" />
 
 
 i go by sheher <img width="20" height="20" alt="IMG_1125" src="https://github.com/user-attachments/assets/04cbfd6c-6cbc-4162-bc88-dddd3db165b9" />
@@ -28,20 +32,27 @@ im mostly seen w my kids or friends
 
 dni: racists,homophobes, n2zis and the basic problematic shit
 im a bit slow on understanding so bare w me.
+<img width="1200" height="675" alt="IMG_1451" src="https://github.com/user-attachments/assets/29d975ea-4037-49a3-98fa-0700d668dccf" />
 
 INT..: greek myth fans!, soul eater fans, creepypasta fans, dottore fans, jjba fans, DDLC fans, PMMM fans.
 
-im also a ganyu/odette kin<img width="20" height="20" alt="IMG_1124" src="https://github.com/user-attachments/assets/276eb09e-7d9f-4af3-8a4e-f6887fe90552" />
-<img width="256" height="256" alt="IMG_1171" src="https://github.com/user-attachments/assets/a923c321-a282-4055-8ae3-a7e8b17d1e5f" />
-<img width="256" height="256" alt="IMG_1172" src="https://github.com/user-attachments/assets/70d5c7e2-e2bc-4cbf-915e-0a2d854ffa48" />
+im also a ganyu/odette Danica kin
 
 
-<img width="274" height="16" alt="IMG_1122" src="https://github.com/user-attachments/assets/a0eae396-c80a-4834-bf2a-ef98904a7c12" />
+<img width="1200" height="2133" alt="IMG_1434" src="https://github.com/user-attachments/assets/9799596e-a4bd-4acb-823b-8251d7274006" />
 
-<img width="1200" height="861" alt="IMG_1113" src="https://github.com/user-attachments/assets/b3953f1f-4de3-4534-9ef9-9c6bb7841396" /> 
+<img width="1920" height="420" alt="IMG_1452" src="https://github.com/user-attachments/assets/945d8574-ace4-45dc-afb2-cc683800ede9" />
+
+<img width="1920" height="420" alt="IMG_1452" src="https://github.com/user-attachments/assets/93273d06-65ad-44af-ac58-7b6ffee29b9f" />
+
+
 friends:  , https://github.com/forgedshadows , https://github.com/GOOD-FOR-NOTHING-CRIMINAL , https://github.com/cosmooirl , https://github.com/CANNIVORE
 <img width="393" height="35" alt="IMG_1123" src="https://github.com/user-attachments/assets/ad7836ec-2dce-4c38-9bf3-e9936d76258a" />
 <img width="530" height="120" alt="IMG_1191" src="https://github.com/user-attachments/assets/987abccb-6a99-4b8e-ba87-cdeedecd5da5" />
+
+
+
+
 
 
 My Main Ocs!!
