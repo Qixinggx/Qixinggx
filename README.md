@@ -1,2 +1,13 @@
-huge wip
-<img width="281" height="211" alt="A2197B87-EF8A-4BA4-8A3C-B8498CFFBB10" src="https://github.com/user-attachments/assets/5cb0c2ea-7a3d-4654-89fb-86bad353c239" />
+<img width="96" height="18" alt="image" src="https://github.com/user-attachments/assets/7d5c93ab-5f0f-40cb-8fd9-e627d3069abd" /><img width="36" height="18" alt="image" src="https://github.com/user-attachments/assets/8993605e-cb6d-4b88-ae1a-86f0ac764e83" />
+    <img width="80" height="18" alt="image" src="https://github.com/user-attachments/assets/df903f10-e079-4ee1-a94a-7d5decb28b22" />
+    <img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/82a1bcb8-38e9-454c-b38d-7aa198c31ddf" />
+
+  ୨୧ ⏔⏔⏔⏔♡⏔⏔⏔⏔ ୨୧ ୨୧ ⏔⏔⏔⏔♡⏔⏔⏔⏔ ୨୧ 
+  
+  <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/06b73a20-a9a2-420d-a439-1c61dd3a7937" />
+𓈒𝔍𝔢𝔞𝔩𝔬𝔲𝔰𝔶 𝔦𝔰 𝔰𝔲𝔠𝔥 𝔞𝔫 𝔢𝔳𝔦𝔩 𝔱𝔥𝔦𝔫𝔤<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/e5d0a149-5938-41e8-9c23-69f3f9c28f46" />
+
+<img width="850" height="498" alt="image" src="https://github.com/user-attachments/assets/b8c985e2-05e2-4f67-93d2-ea9a8d5634e1" /> 
+
+`#FA2A55`<ins>𝓢traw 𝓟age </ins>      |    <ins>**𝓓iscord** <ins>      |   <ins>**ATA** <ins>
+<img width="858" height="135" alt="image" src="https://github.com/user-attachments/assets/5f3bea86-8a22-486e-af01-b984075e365e" />
