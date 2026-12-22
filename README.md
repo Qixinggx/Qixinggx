@@ -9,5 +9,6 @@
 
 <img width="850" height="498" alt="image" src="https://github.com/user-attachments/assets/b8c985e2-05e2-4f67-93d2-ea9a8d5634e1" /> 
 
-`#FA2A55`<ins>𝓢traw 𝓟age </ins>      |    <ins>**𝓓iscord** <ins>      |   <ins>**ATA** <ins>
+`<ins>[Straw](https://cocogoattxx.straw.page) </ins> <ins>[Prnspage](https://en.pronouns.page/@Evilfoxlady) <ins> <ins>[ATA](https://envioussfoxx.atabook.org/) <ins> <img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/84070780-5141-4dbe-8f61-ac240f9cd9d1" />
+
 <img width="858" height="135" alt="image" src="https://github.com/user-attachments/assets/5f3bea86-8a22-486e-af01-b984075e365e" />
