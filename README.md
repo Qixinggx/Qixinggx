@@ -11,4 +11,8 @@
 
 `<ins>[Straw](https://cocogoattxx.straw.page) </ins> <ins>[Prnspage](https://en.pronouns.page/@Evilfoxlady) <ins> <ins>[ATA](https://envioussfoxx.atabook.org/) <ins> <img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/84070780-5141-4dbe-8f61-ac240f9cd9d1" />
 
-
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31icf55wgytlx2heymk5dy2thcxq&cover_image=true&theme=default&show_offline=false&background_color=000000&interchange=true&profanity=true&hide_remaster=false&bar_color=d13343">
+  </a>
+</p>
